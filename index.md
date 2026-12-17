@@ -48,9 +48,9 @@ Currently I am a postdoctoral researcher at Federal University of Minas Gerais.
 
 5.  Geovane M. L. Andrade, Martino Garonzi, **Lucas C. Lopes**, Claude Marion (2026+). On monomiality, generation and prime graphs of finite groups with the Magnus Property. **Submitted**.
 
-- (Temporary title) On the center of the completed group algebra of free profinite constructions (joint with John MacQuarrie): *soon*.
+6. **Lucas C. Lopes** (2027+). Embeddings of relatively projective profinite groups. **Submitted**.
 
-- (Temporary title) Embeddings of relatively projective profinite groups: *Manuscript in preparation*
+- (Temporary title) On the center of the completed group algebra of free profinite constructions (joint with John MacQuarrie): *soon*.
 
 - (Temporary title) Frattini cover of *PSL_2(q)* (joint with Thomas Weigel): *Manuscript in preparation*.
 
