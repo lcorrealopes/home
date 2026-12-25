@@ -48,16 +48,16 @@ Currently I am a postdoctoral researcher at Federal University of Minas Gerais.
 
 5.  Geovane M. L. Andrade, Martino Garonzi, **Lucas C. Lopes**, Claude Marion (2026+). On monomiality, generation and prime graphs of finite groups with the Magnus Property. Not available on arxiv. **Submitted**.
 
-6. **Lucas C. Lopes** (2027+). Embeddings of relatively projective profinite groups. Available on <a href="https://arxiv.org/abs/">arxiv</a>. **Submitted**.
+6. **Lucas C. Lopes** (2027+). Embeddings of relatively projective profinite groups. Available on <a href="https://arxiv.org/abs/2612.40765">arxiv</a>. **Submitted**.
 
     <details style="margin-top: -10px; margin-bottom: 1.5em;">
     <summary><strong>Abstract</strong></summary>
-    <p>We prove that if *(G,T)* is a *C*-projective group-pile, then every homomorphism *p: G \to L* of pro-*C* groups injective on the stabilizers lifts to an embedding of *G* in a free pro-*C* product *K = L \amalg F*, with *T* embedded as a *G*-subspace of *L\K*. We deduce a characterization of *C*-projective group-piles in terms of actions on *C*-simply connected profinite graphs and answer a question of K. Ersoy and W. Herfort on prosoluble subgroups of free profinite products. We also prove that if *(G,T)* is a projective group-pile with pro-p stabilizers, then the canonical epimorphism onto its maximal pro-p quotient *G(p)* splits and *G* is an absolute Galois group if, and only if, *G(p)* is.</p>
+    <p>We prove that if (G,T) is a C-projective group-pile, then every homomorphism p: G \to L of pro-C groups injective on the stabilizers lifts to an embedding of G in a free pro-C product K = L \amalg F, with T embedded as a G-subspace of L\K. We deduce a characterization of C-projective group-piles in terms of actions on C-simply connected profinite graphs and answer a question of K. Ersoy and W. Herfort on prosoluble subgroups of free profinite products. We also prove that if (G,T) is a projective group-pile with pro-p stabilizers, then the canonical epimorphism onto its maximal pro-p quotient G(p) splits and G is an absolute Galois group if, and only if, G(p) is.</p>
     </details>
 
-- (Temporary title) On the center of the completed group algebra of free profinite constructions (joint with John MacQuarrie): *soon*.
+- On the center of the completed group algebra of free profinite constructions (joint with John MacQuarrie): *Manuscript in preparation*.
 
-- (Temporary title) Frattini cover of *PSL_2(q)* (joint with Thomas Weigel): *Manuscript in preparation*.
+- Frattini cover of *PSL_2(q)* (joint with Thomas Weigel): *Manuscript in preparation*.
 
 ## My coauthors 
 
